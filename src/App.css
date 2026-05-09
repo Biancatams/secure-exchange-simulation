@@ -1,38 +1,140 @@
-.App {
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: monospace;
+  background: #fff5f5;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.title {
   text-align: center;
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #222;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.input-area {
+  background: white;
+  border: 1px solid #f4a89a;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 24px;
   display: flex;
   flex-direction: column;
+  gap: 12px;
+}
+
+.input-row {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+}
+
+.input-row label {
+  width: 200px;
+  font-size: 14px;
+  color: #333;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid #f4a89a;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.run-btn {
+  margin-top: 6px;
+  padding: 10px 20px;
+  background: #e8735a;
   color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  align-self: flex-start;
 }
 
-.App-link {
-  color: #61dafb;
+.run-btn:hover {
+  background: #d45f46;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+.section {
+  background: white;
+  border: 1px solid #f4a89a;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: bold;
+  color: #e8735a;
+  border-bottom: 1px solid #fce4e0;
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+}
+
+.info-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+
+.info-label {
+  color: #666;
+  min-width: 220px;
+}
+
+.info-value {
+  color: #111;
+  font-weight: bold;
+  word-break: break-all;
+}
+
+.block-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.block-table th {
+  background: #fce4e0;
+  padding: 6px 10px;
+  text-align: left;
+  border: 1px solid #f4a89a;
+}
+
+.block-table td {
+  padding: 6px 10px;
+  border: 1px solid #f4a89a;
+  word-break: break-all;
+}
+
+.final-output {
+  background: #fce4e0;
+  padding: 14px;
+  border-radius: 4px;
+  font-size: 14px;
+  word-break: break-all;
 }
